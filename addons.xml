@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.tambk" name="Tambk Tecnologias Repositorio" version="1.0.0" provider-name="Tambk Tecnologias">
+    <extension point="xbmc.addon.repository" name="Tambk Tecnologias Repositorio">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/vital777/repo-tambk/main/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/vital777/repo-tambk/main/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/vital777/repo-tambk/main/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>Repositorio Oficial Tambk Tecnologias</summary>
+        <description>Atualizacoes automaticas do sistema Tambk Tecnologias.</description>
+        <platform>all</platform>
+    </extension>
+</addon>
+<addon id="service.assinatura" name="Gerenciador de Assinatura" version="1.0.0" provider-name="SeuSistema">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="pt_BR">Controle de acesso e assinatura</summary>
+        <platform>all</platform>
+    </extension>
+</addon>
+</addons>
